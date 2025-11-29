@@ -1,5 +1,5 @@
 /system             erofs     system                                flags=display=system;logical
-/system             f2fs      system                                flags=display=system;logical
+/system             f2fs      /dev/block/by-name/system                           flags=display=system;logical
 /system             ext4      system                                flags=display=system;logical
 /vendor             erofs     vendor                                flags=display=vendor;logical
 /product            erofs     product                               flags=display=product;logical
